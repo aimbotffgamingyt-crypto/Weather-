@@ -254,60 +254,6 @@
             <p id="ui-loading-title" class="font-display font-semibold text-lg">Syncing atmospheric data...</p>
             <p id="ui-loading-sub" class="text-sm text-white/70">Fetching real-time telemetry for HXZZSEON</p>
         </div>
-                </div>
-
-                <!-- Mobile Unit Toggle & GPS -->
-                <div class="flex md:hidden items-center gap-2">
-                    <button onclick="useMyLocation()" title="Use My Location" class="p-2.5 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/20 transition active:scale-95">
-                        <i data-lucide="navigation" class="w-5 h-5"></i>
-                    </button>
-                    <button onclick="toggleUnit()" class="unit-toggle-btn px-3.5 py-2 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/20 font-display font-bold text-sm transition active:scale-95">
-                        °C
-                    </button>
-                </div>
-            </div>
-
-            <!-- Search Bar with Autocomplete Dropdown -->
-            <div class="relative w-full md:w-96 z-40">
-                <div class="relative flex items-center">
-                    <i data-lucide="search" class="w-4 h-4 text-white/70 absolute left-4 pointer-events-none"></i>
-                    <input 
-                        type="text" 
-                        id="city-search-input" 
-                        placeholder="Search any city worldwide..." 
-                        autocomplete="off"
-                        class="w-full pl-11 pr-10 py-3 rounded-2xl bg-white/15 hover:bg-white/20 focus:bg-white/25 border border-white/25 text-white placeholder-white/65 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-white/40 transition backdrop-blur-md"
-                    >
-                    <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-3.5 text-white/70 hover:text-white">
-                        <i data-lucide="x" class="w-4 h-4"></i>
-                    </button>
-                </div>
-
-                <!-- Autocomplete Results Dropdown -->
-                <div id="search-results-dropdown" class="hidden absolute left-0 right-0 mt-2 rounded-2xl bg-slate-900/90 backdrop-blur-xl border border-white/20 shadow-2xl overflow-hidden divide-y divide-white/10">
-                    <!-- Dynamic results injected here -->
-                </div>
-            </div>
-
-            <!-- Desktop Controls: GPS & Unit Switcher -->
-            <div class="hidden md:flex items-center gap-2.5">
-                <button onclick="useMyLocation()" class="flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/20 text-sm font-medium transition active:scale-95">
-                    <i data-lucide="navigation" class="w-4 h-4 text-sky-300"></i>
-                    <span>My Location</span>
-                </button>
-                <div class="flex items-center p-1 rounded-2xl bg-white/15 border border-white/20">
-                    <button id="btn-celsius" onclick="setUnit('C')" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-slate-900 shadow transition">°C</button>
-                    <button id="btn-fahrenheit" onclick="setUnit('F')" class="px-3 py-1.5 rounded-xl text-xs font-bold text-white/80 hover:text-white transition">°F</button>
-                </div>
-            </div>
-        </header>
-
-        <!-- Loading Skeleton State -->
-        <div id="loading-overlay" class="hidden py-24 flex flex-col items-center justify-center text-center">
-            <div class="w-14 h-14 border-4 border-white/25 border-t-white rounded-full animate-spin mb-4"></div>
-            <p class="font-display font-semibold text-lg">Syncing atmospheric data...</p>
-            <p class="text-sm text-white/70">Fetching real-time telemetry for HXZZSEON</p>
-        </div>
 
         <!-- Main Weather Dashboard Content -->
         <main id="weather-dashboard" class="space-y-5 transition-opacity duration-500">
@@ -561,13 +507,13 @@
                 useLocalDigits: true,
                 digits: ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'],
                 ui: {
-                    brandSubtitle: 'আবহাওয়া ইঞ্জিন',
+                    brandSubtitle: 'আবহাওয়া ইঞ্জিন',
                     searchPlaceholder: 'যেকোনো শহরের নাম লিখুন...',
-                    noCityFound: 'কোনো শহর পাওয়া যায়নি',
+                    noCityFound: 'কোনো শহর পাওয়া যায়নি',
                     myLocation: 'আমার অবস্থান',
                     save: 'সেভ',
                     saved: 'সেভ করা আছে',
-                    local: 'সময়',
+                    local: 'সময়',
                     feelsLike: 'অনুভূত হচ্ছে',
                     high: 'সর্বোচ্চ',
                     low: 'সর্বনিম্ন',
@@ -579,29 +525,29 @@
                     minMax: 'সর্বনিম্ন / সর্বোচ্চ',
                     today: 'আজ',
                     sourceLabel: 'তথ্যসূত্র: Open-Meteo লাইভ',
-                    aqiTitle: 'বায়ুর মান (AQI)',
+                    aqiTitle: 'বায়ুর মান (AQI)',
                     uvTitle: 'ইউভি সূচক (UV)',
                     maxToday: 'আজ সর্বোচ্চ',
                     windTitle: 'বাতাসের গতি',
                     direction: 'দিক',
                     humidityTitle: 'আর্দ্রতা',
                     dewPoint: 'শিশিরাঙ্ক',
-                    sunCycle: 'সূর্যোদয় ও সূর্যাস্ত',
-                    sunrise: 'সূর্যোদয়',
+                    sunCycle: 'সূর্যোদয় ও সূর্যাস্ত',
+                    sunrise: 'সূর্যোদয়',
                     sunset: 'সূর্যাস্ত',
-                    pressureVis: 'বায়ুচাপ ও দৃশ্যমানতা',
-                    pressure: 'বায়ুচাপ',
+                    pressureVis: 'বায়ুচাপ ও দৃশ্যমানতা',
+                    pressure: 'বায়ুচাপ',
                     visibility: 'দৃশ্যমানতা',
-                    loadingTitle: 'আবহাওয়ার তথ্য লোড হচ্ছে...',
+                    loadingTitle: 'আবহাওয়ার তথ্য লোড হচ্ছে...',
                     loadingSub: 'HXZZSEON লাইভ টেলিমেট্রি সংযুক্ত হচ্ছে',
-                    footerText: 'লাইভ আবহাওয়া ও বায়ুর মান পর্যবেক্ষণ',
+                    footerText: 'লাইভ আবহাওয়া ও বায়ুর মান পর্যবেক্ষণ',
                     detectingGps: 'আপনার জিপিএস লোকেশন খোঁজা হচ্ছে...',
-                    gpsDenied: 'লোকেশন অনুমতি পাওয়া যায়নি। ডিফল্ট শহর দেখানো হচ্ছে।',
-                    gpsUnsupported: 'আপনার ব্রাউজারে জিপিএস সমর্থিত নয়।',
+                    gpsDenied: 'লোকেশন অনুমতি পাওয়া যায়নি। ডিফল্ট শহর দেখানো হচ্ছে।',
+                    gpsUnsupported: 'আপনার ব্রাউজারে জিপিএস সমর্থিত নয়।',
                     offlineNotice: 'অফলাইন মোড: সংরক্ষিত পূর্বাভাস দেখানো হচ্ছে।',
-                    resetNotice: 'মাদারীপুর, বাংলাদেশে ফিরে আসা হয়েছে',
-                    citySaved: 'প্রিয় তালিকায় যুক্ত হয়েছে',
-                    cityRemoved: 'প্রিয় তালিকা থেকে সরানো হয়েছে'
+                    resetNotice: 'মাদারীপুর, বাংলাদেশে ফিরে আসা হয়েছে',
+                    citySaved: 'প্রিয় তালিকায় যুক্ত হয়েছে',
+                    cityRemoved: 'প্রিয় তালিকা থেকে সরানো হয়েছে'
                 },
                 days: ['রবি', 'সোম', 'মঙ্গল', 'বুধ', 'বৃহঃ', 'শুক্র', 'শনি'],
                 compass: ['উত্তর', 'উত্তর-পূর্ব', 'পূর্ব', 'দক্ষিণ-পূর্ব', 'দক্ষিণ', 'দক্ষিণ-পশ্চিম', 'পশ্চিম', 'উত্তর-পশ্চিম'],
@@ -610,43 +556,43 @@
                     clearNight: 'পরিষ্কার রাত',
                     partlyCloudy: 'আংশিক মেঘলা',
                     overcast: 'মেঘাচ্ছন্ন আকাশ',
-                    fog: 'কুয়াশাচ্ছন্ন',
+                    fog: 'কুয়াশাচ্ছন্ন',
                     lightRain: 'হালকা বৃষ্টি',
                     heavyRain: 'ভারী বৃষ্টিপাত',
                     snow: 'তুষারপাত',
                     storm: 'বজ্রসহ বৃষ্টি',
-                    fair: 'মনোরম আবহাওয়া'
+                    fair: 'মনোরম আবহাওয়া'
                 },
                 summaries: {
-                    sun: 'সারাদিন রোদেলা ও পরিষ্কার আবহাওয়া বিরাজ করবে।',
+                    sun: 'সারাদিন রোদেলা ও পরিষ্কার আবহাওয়া বিরাজ করবে।',
                     night: 'শান্ত ও পরিষ্কার রাত, মনোরম বাতাস বইছে।',
                     cloud: 'আকাশে হালকা মেঘের আনাগোনা থাকবে।',
-                    rain: 'বৃষ্টির সম্ভাবনা রয়েছে, বাইরে বের হলে ছাতা সাথে রাখুন।',
-                    storm: 'বজ্রঝড়ের সম্ভাবনা রয়েছে, নিরাপদ আশ্রয়ে থাকুন।',
-                    snow: 'শীতল আবহাওয়া ও তুষারপাতের সম্ভাবনা রয়েছে।'
+                    rain: 'বৃষ্টির সম্ভাবনা রয়েছে, বাইরে বের হলে ছাতা সাথে রাখুন।',
+                    storm: 'বজ্রঝড়ের সম্ভাবনা রয়েছে, নিরাপদ আশ্রয়ে থাকুন।',
+                    snow: 'শীতল আবহাওয়া ও তুষারপাতের সম্ভাবনা রয়েছে।'
                 },
                 aqi: {
                     good: 'ভালো',
                     goodDesc: 'বিশুদ্ধ বাতাস, বাইরের কাজের জন্য দারুণ উপযোগী।',
                     moderate: 'মাঝারি',
-                    moderateDesc: 'বায়ুর মান মোটামুটি গ্রহণযোগ্য।',
+                    moderateDesc: 'বায়ুর মান মোটামুটি গ্রহণযোগ্য।',
                     sensitive: 'সংবেদনশীল',
-                    sensitiveDesc: 'সংবেদনশীল ব্যক্তিদের বাইরে কম যাওয়া উচিত।',
+                    sensitiveDesc: 'সংবেদনশীল ব্যক্তিদের বাইরে কম যাওয়া উচিত।',
                     unhealthy: 'অস্বাস্থ্যকর',
-                    unhealthyDesc: 'বাইরে দীর্ঘক্ষণ অবস্থান এড়িয়ে চলুন।'
+                    unhealthyDesc: 'বাইরে দীর্ঘক্ষণ অবস্থান এড়িয়ে চলুন।'
                 },
                 uv: {
                     low: 'কম',
-                    lowDesc: 'রোদ থেকে বাড়তি সুরক্ষার প্রয়োজন নেই।',
+                    lowDesc: 'রোদ থেকে বাড়তি সুরক্ষার প্রয়োজন নেই।',
                     moderate: 'মাঝারি',
                     moderateDesc: 'দুপুরের রোদে সানস্ক্রিন বা ছাতা ব্যবহার করুন।',
                     high: 'বেশি',
-                    highDesc: 'সকাল ১০টা থেকে বিকাল ৪টা পর্যন্ত রোদ এড়িয়ে চলুন।',
+                    highDesc: 'সকাল ১০টা থেকে বিকাল ৪টা পর্যন্ত রোদ এড়িয়ে চলুন।',
                     veryHigh: 'অত্যধিক',
-                    veryHighDesc: 'সরাসরি রোদ এড়িয়ে চলুন; SPF 30+ ব্যবহার করুন।'
+                    veryHighDesc: 'সরাসরি রোদ এড়িয়ে চলুন; SPF 30+ ব্যবহার করুন।'
                 },
                 humidity: {
-                    comfortable: 'আরামদায়ক',
+                    comfortable: 'আরামদায়ক',
                     humid: 'আর্দ্র',
                     dry: 'শুষ্ক'
                 }
